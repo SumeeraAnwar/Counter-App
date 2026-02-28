@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Poiret+One&family=Viaoda+Libre&display=swap");
+
+:root {
+  --background: hsl(270, 20%, 8%);
+  --background-gradient: hsl(280, 25%, 12%);
+  --border: hsl(40, 65%, 80%);
+  --text: #fff;
+  --button-hover: hsl(280, 25%, 12%);
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(
+    circle at 100% 0%,
+    var(--background-gradient),
+    var(--background)
+  );
+  height: 100vh;
+  color: var(--text);
+}
+
+h1 {
+  text-align: center;
+  margin-top: 70px;
+}
+.card {
+  background: var(--background);
+  width: 25rem;
+  max-width: 90vw;
+  height: 20rem;
+  border: 1px solid var(--border);
+  padding: 1rem;
+  border-radius: 20px;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+}
+button {
+  all: unset;
+  border: 1px solid var(--border);
+  font-size: 25px;
+  padding: 10px 45px;
+  border-radius: 20px;
+  position: relative;
+  margin: 0 auto;
+  cursor: pointer;
+  color: var(--text);
+}
+button:hover {
+  background: var(--button-hover);
+  color: var(--text);
+}
+p {
+  margin-top: 10px;
+  font-size: 30px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
